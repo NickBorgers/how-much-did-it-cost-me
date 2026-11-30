@@ -155,68 +155,67 @@ const PERMANENT_SPENDING = {
 // The workflow searches for spending scandals, controversies, and hot topics
 const TRENDING_SPENDING = {
   trending1: {
-    label: 'Iran War Supplemental Request',
-    value: 87_600_000_000,           // $87.6 billion (White House emergency supplemental request)
-    source: 'CSIS / PBS NewsHour / Military Times',
-    sourceUrl: 'https://www.csis.org/analysis/war-costs-make-third-876-billion-supplemental-request',
-    lastVerified: '2026-08-03',
+    label: 'Iran War Cost So Far (Pentagon Estimate)',
+    value: 47_100_000_000,           // $47.1 billion (Pentagon estimate to Congress, as of Oct 16, 2026)
+    source: 'Pentagon report to Congress (via AP / PBS NewsHour)',
+    sourceUrl: 'https://www.pbs.org/newshour/world/american-taxpayers-bill-for-iran-war-grows-to-estimated-47-1-billion',
+    lastVerified: '2026-11-30',
     category: 'defense',
-    notes: 'White House asked Congress on June 24, 2026 for $87.6B, with $67.1B (77%) going to the Pentagon; DoD says the war has cost $37.5B so far but outside analysts put the real figure near $200B; the Pentagon warns it runs out of war funding within weeks'
+    notes: 'Pentagon says the war has cost $47.1B, about $29B of it for replacing munitions, and the figure leaves out damage to U.S. bases; later reports put it near $48.3B. Congress never appropriated money for the war, and some Democrats want to block war funding at the Dec. 11 shutdown deadline'
   },
   trending2: {
-    label: 'Golden Dome Missile Shield',
-    value: 1_200_000_000_000,        // $1.2 trillion (CBO 20-year build + maintain estimate)
-    source: 'Congressional Budget Office (via NPR / Defense News)',
-    sourceUrl: 'https://www.npr.org/2026/05/13/g-s1-121780/trumps-golden-dome-cost',
-    lastVerified: '2026-08-03',
+    label: 'Trump-Class "Golden Fleet" Battleships',
+    value: 275_000_000_000,          // $275 billion (CBO estimate for 15 ships through 2056)
+    source: 'Congressional Budget Office (via House Armed Services Committee Democrats)',
+    sourceUrl: 'https://democrats-armedservices.house.gov/2026/8/smith-and-courtney',
+    lastVerified: '2026-11-30',
     category: 'defense',
-    notes: 'CBO says $1.2T over 20 years - roughly 6x the $185B the administration budgeted in FY2027; space-based interceptors alone are ~70% of acquisition cost; Pentagon disputes the estimate and still will not publish a price tag of its own'
+    notes: 'CBO puts 15 battleships at ~$275B, with the lead ship at $23.4B (the Navy had estimated $15.1B); the White House wants an exemption for the battleship in the December stopgap, while Senate appropriators are moving to strip near-term funding after Democratic midterm gains'
   },
   trending3: {
-    label: 'ICE Detention Expansion',
-    value: 45_000_000_000,           // $45 billion (detention expansion funding in the 2025 reconciliation law)
-    source: 'Brennan Center for Justice / Washington Post',
-    sourceUrl: 'https://www.brennancenter.org/our-work/research-reports/how-ices-budget-boom-changing-immigration-detention',
-    lastVerified: '2026-08-03',
+    label: 'ICE Detention Expansion (GAO Audit)',
+    value: 45_000_000_000,           // $45 billion (detention funding through FY2029 in the 2025 reconciliation law)
+    source: 'Government Accountability Office (via CBS News)',
+    sourceUrl: 'https://www.cbsnews.com/news/ice-spending-detention-capacity-gao-report/',
+    lastVerified: '2026-11-30',
     category: 'general',
-    notes: '$45B for detention expansion - a ~400% increase that exceeds the entire federal prison system budget; ICE plans $38.3B on converting 24 warehouses into detention centers, and on July 27, 2026 extended a no-bid El Paso contract worth up to $776M more amid nationwide protests'
+    notes: 'A GAO report released Nov. 19, 2026 says ICE wasted millions in its rush to spend its $45B detention budget: it paid ~$1.07B for 11 warehouses, often 50%+ above assessed value, and now plans to sell seven of them. About $9B has been committed so far'
   },
   trending4: {
-    label: 'Record 2026 Farm Bailout Payments',
-    value: 55_300_000_000,           // $55.3 billion (total 2026 federal farm program payments if the new request is approved)
-    source: 'Environmental Working Group / USDA',
-    sourceUrl: 'https://www.ewg.org/news-insights/news/2026/07/triple-dipping-taxpayer-dollars-trump-eyes-billions-more-subsidies',
-    lastVerified: '2026-08-03',
+    label: 'Tariff Refunds After Supreme Court Ruling',
+    value: 126_000_000_000,          // $126 billion (FY2026 tariff refunds incl. interest, per CBO)
+    source: 'Congressional Budget Office Monthly Budget Review',
+    sourceUrl: 'https://www.cbo.gov/publication/61986',
+    lastVerified: '2026-11-30',
     category: 'general',
-    notes: 'A new $11B tariff-relief request on top of $44B already promised would push 2026 farm payments to a record $55.3B; critics call it "triple dipping" - roughly 40% is projected to flow to the largest farms, and the money comes from USDA accounts, not tariff revenue'
+    notes: 'After the Supreme Court struck down the IEEPA tariffs in February, Treasury returned ~$126B (duties plus interest) in FY2026. The money goes to importers, not to the consumers who paid higher prices, and other estimates of the total run as high as $175B'
   },
   trending5: {
-    label: 'Medicare Fraud Identified (HHS Claim)',
-    value: 42_000_000_000,           // $42 billion (fraud HHS says it has identified to date)
-    source: 'U.S. Department of Health and Human Services / CMS',
-    sourceUrl: 'https://www.hhs.gov/press-room/hhs-defers-medicaid-payments-california-minnesota-fraud-review.html',
-    lastVerified: '2026-08-03',
-    category: 'medicare',
-    notes: 'HHS said on July 21, 2026 it has identified $42B in Medicare fraud while deferring $1B+ in Medicaid payments to California and Minnesota; the figure is a claim, not an audited total - GAO separately pegged FY2025 improper payments at $57B for Medicare and $37B for Medicaid'
+    label: '2022 Omnibus Ruled Unconstitutional',
+    value: 1_700_000_000_000,        // $1.7 trillion (2022 Consolidated Appropriations Act)
+    source: 'U.S. Court of Appeals for the Fifth Circuit (via CNN)',
+    sourceUrl: 'https://www.cnn.com/2026/11/21/politics/biden-funding-bill-unconstitutional-appeals-court',
+    lastVerified: '2026-11-30',
+    category: 'general',
+    notes: 'On Nov. 21, 2026 the full appeals court ruled 9-8 that the $1.7T pandemic-era spending law was passed unconstitutionally because House proxy votes did not count toward a quorum; experts warn the ruling could put other proxy-vote laws in doubt'
   },
   trending6: {
-    label: 'Interest on the Debt (9 Months of FY2026)',
-    value: 857_000_000_000,          // $857 billion (net interest, first 9 months of FY2026)
-    source: 'Congressional Budget Office (via Taxpayers for Common Sense)',
-    sourceUrl: 'https://www.taxpayer.net/budget-appropriations-tax/nine-months-1-4-trillion-the-congressional-budget-office-releases-monthly-budget-review/',
-    lastVerified: '2026-08-03',
-    category: 'interest',
-    notes: 'CBO: $857B in net interest through nine months of FY2026 - over $3B a day, against a $1.4T deficit; the deficit is only holding steady because tariff revenue is up, not because spending slowed'
+    label: 'Harvest Fuel Relief Farm Payments',
+    value: 8_000_000_000,            // $8 billion (one-time farmer fuel-cost relief)
+    source: 'USDA Farm Service Agency',
+    sourceUrl: 'https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program',
+    lastVerified: '2026-11-30',
+    category: 'general',
+    notes: 'Critics call it another farm bailout: USDA published per-acre payment rates on Nov. 30, 2026, but applications will not open until January 2027. It comes on top of $12B in Farmer Bridge Assistance and ~$14B in ARC/PLC payments'
   },
   trending7: {
-    label: 'Protecting American Taxpayers Act (Claimed Savings)',
-    value: 240_000_000_000,          // $240 billion (sponsor's projected savings)
-    source: 'Sen. Joni Ernst (S. 4378) / Citizens Against Government Waste',
-    sourceUrl: 'https://www.cagw.org/this-week-in-waste-july-17-2026/',
-    lastVerified: '2026-08-03',
-    category: 'general',
-    notes: 'Introduced July 2026, bundling 15 separate bills that the sponsor projects would save $240B; the estimate comes from the sponsor rather than CBO and has not been independently scored',
-    isSavings: true
+    label: 'Interest on the Debt (FY2026)',
+    value: 1_400_000_000_000,        // $1.4 trillion (total FY2026 interest per GAO audit)
+    source: 'Government Accountability Office audit (via The Center Square / Just the News)',
+    sourceUrl: 'https://justthenews.com/nation/states/center-square/interest-debt-cost-14-trillion-last-year-audit-finds',
+    lastVerified: '2026-11-30',
+    category: 'interest',
+    notes: 'GAO says interest on the debt cost $1.4T in FY2026, with ~$1.1T paid to bondholders and the rest credited to trust funds; CBO counts net interest at $1.14T (up 11%), more than Medicare. FY2026 ended with a ~$2T deficit'
   }
 };
 
