@@ -155,67 +155,67 @@ const PERMANENT_SPENDING = {
 // The workflow searches for spending scandals, controversies, and hot topics
 const TRENDING_SPENDING = {
   trending1: {
-    label: 'Iran War Supplemental Request',
-    value: 87_600_000_000,           // $87.6 billion (White House emergency supplemental request)
-    source: 'CSIS / PBS NewsHour / Military Times',
-    sourceUrl: 'https://www.csis.org/analysis/war-costs-make-third-876-billion-supplemental-request',
-    lastVerified: '2026-08-03',
+    label: 'Pentagon $350B Supplemental Request',
+    value: 350_000_000_000,          // $350 billion (administration's military supplemental request)
+    source: 'CNN / Washington Examiner / HNGN',
+    sourceUrl: 'https://www.hngn.com/articles/273852/20261117/dec-11-funding-fight-iran-war-350b-defense-plan.htm',
+    lastVerified: '2026-12-07',
     category: 'defense',
-    notes: 'White House asked Congress on June 24, 2026 for $87.6B, with $67.1B (77%) going to the Pentagon; DoD says the war has cost $37.5B so far but outside analysts put the real figure near $200B; the Pentagon warns it runs out of war funding within weeks'
+    notes: 'White House wants $350B more for munitions, Golden Dome, drones and AI as part of a $1.5T defense topline; it is the central fight ahead of the Dec. 11 shutdown deadline, with Senate Democrats demanding limits on offensive Iran operations. Sen. Collins predicts the final amount will be "considerably less" - one report says only ~$69B may survive'
   },
   trending2: {
-    label: 'Golden Dome Missile Shield',
-    value: 1_200_000_000_000,        // $1.2 trillion (CBO 20-year build + maintain estimate)
-    source: 'Congressional Budget Office (via NPR / Defense News)',
-    sourceUrl: 'https://www.npr.org/2026/05/13/g-s1-121780/trumps-golden-dome-cost',
-    lastVerified: '2026-08-03',
+    label: 'Iran War Cost (Pentagon Estimate)',
+    value: 48_300_000_000,           // $48.3 billion (DoD estimate as of Nov. 13, 2026)
+    source: 'U.S. Department of Defense testimony to Senate Armed Services (via AP)',
+    sourceUrl: 'https://www.wcjb.com/2026/11/20/pentagon-puts-iran-war-cost-483-billion-excluding-base-damage/',
+    lastVerified: '2026-12-07',
     category: 'defense',
-    notes: 'CBO says $1.2T over 20 years - roughly 6x the $185B the administration budgeted in FY2027; space-based interceptors alone are ~70% of acquisition cost; Pentagon disputes the estimate and still will not publish a price tag of its own'
+    notes: 'Pentagon told senators on Nov. 19, 2026 the war has cost $48.3B, up from $47.1B in late October; the figure excludes damage to U.S. bases (at least $400M in Bahrain alone, per independent estimates) and lawmakers are demanding the unreleased numbers. Outside analysts have put the true cost far higher'
   },
   trending3: {
-    label: 'ICE Detention Expansion',
-    value: 45_000_000_000,           // $45 billion (detention expansion funding in the 2025 reconciliation law)
-    source: 'Brennan Center for Justice / Washington Post',
-    sourceUrl: 'https://www.brennancenter.org/our-work/research-reports/how-ices-budget-boom-changing-immigration-detention',
-    lastVerified: '2026-08-03',
-    category: 'general',
-    notes: '$45B for detention expansion - a ~400% increase that exceeds the entire federal prison system budget; ICE plans $38.3B on converting 24 warehouses into detention centers, and on July 27, 2026 extended a no-bid El Paso contract worth up to $776M more amid nationwide protests'
+    label: 'F-35 Spare Parts the Pentagon Lost Track Of',
+    value: 2_500_000_000,            // $2.5 billion (value of 17,000 untracked parts)
+    source: 'Government Accountability Office (via Citizens Against Government Waste)',
+    sourceUrl: 'https://www.cagw.org/this-week-in-waste-november-20-2026/',
+    lastVerified: '2026-12-07',
+    category: 'defense',
+    notes: 'A Nov. 9, 2026 GAO report found the F-35 logistics system failed to track 17,000 spare parts worth $2.5B; GAO says DoD has made minimal progress on parts accountability since a 2023 report found over one million parts had been lost'
   },
   trending4: {
-    label: 'Record 2026 Farm Bailout Payments',
-    value: 55_300_000_000,           // $55.3 billion (total 2026 federal farm program payments if the new request is approved)
-    source: 'Environmental Working Group / USDA',
-    sourceUrl: 'https://www.ewg.org/news-insights/news/2026/07/triple-dipping-taxpayer-dollars-trump-eyes-billions-more-subsidies',
-    lastVerified: '2026-08-03',
+    label: 'ICE Facility Spending Without Oversight',
+    value: 3_000_000_000,            // $3 billion+ (ICE facility spending GAO says lacked proper planning)
+    source: 'Government Accountability Office (via Federal News Network)',
+    sourceUrl: 'https://federalnewsnetwork.com/federal-newscast/2026/11/new-report-finds-ice-multi-billion-dollar-facilities-expenditures-lacked-oversight/',
+    lastVerified: '2026-12-07',
     category: 'general',
-    notes: 'A new $11B tariff-relief request on top of $44B already promised would push 2026 farm payments to a record $55.3B; critics call it "triple dipping" - roughly 40% is projected to flow to the largest farms, and the money comes from USDA accounts, not tariff revenue'
+    notes: 'GAO found in November 2026 that ICE spent more than $3B on detention facilities without adequately assessing scope, timelines or costs; ICE now plans to sell some of the facilities it bought last year. "More than $3B" is a floor, not an exact total'
   },
   trending5: {
-    label: 'Medicare Fraud Identified (HHS Claim)',
-    value: 42_000_000_000,           // $42 billion (fraud HHS says it has identified to date)
-    source: 'U.S. Department of Health and Human Services / CMS',
-    sourceUrl: 'https://www.hhs.gov/press-room/hhs-defers-medicaid-payments-california-minnesota-fraud-review.html',
-    lastVerified: '2026-08-03',
-    category: 'medicare',
-    notes: 'HHS said on July 21, 2026 it has identified $42B in Medicare fraud while deferring $1B+ in Medicaid payments to California and Minnesota; the figure is a claim, not an audited total - GAO separately pegged FY2025 improper payments at $57B for Medicare and $37B for Medicaid'
+    label: 'FY2026 Federal Deficit',
+    value: 2_000_000_000_000,        // $2.0 trillion (CBO, full fiscal year 2026)
+    source: 'Congressional Budget Office - Monthly Budget Review',
+    sourceUrl: 'https://www.cbo.gov/publication/61986',
+    lastVerified: '2026-12-07',
+    category: 'general',
+    notes: 'CBO says the FY2026 deficit hit about $2.0T, up $217B (12%) from last year and $140B worse than projected, largely because tariff (customs) revenue came in well short of expectations; interest, the big entitlements and military spending drove the outlay growth. This is borrowing, not a single program'
   },
   trending6: {
-    label: 'Interest on the Debt (9 Months of FY2026)',
-    value: 857_000_000_000,          // $857 billion (net interest, first 9 months of FY2026)
-    source: 'Congressional Budget Office (via Taxpayers for Common Sense)',
-    sourceUrl: 'https://www.taxpayer.net/budget-appropriations-tax/nine-months-1-4-trillion-the-congressional-budget-office-releases-monthly-budget-review/',
-    lastVerified: '2026-08-03',
-    category: 'interest',
-    notes: 'CBO: $857B in net interest through nine months of FY2026 - over $3B a day, against a $1.4T deficit; the deficit is only holding steady because tariff revenue is up, not because spending slowed'
+    label: 'Medicare Advantage Overpayments (2026)',
+    value: 76_000_000_000,           // $76 billion (MedPAC estimate for 2026)
+    source: 'Medicare Payment Advisory Commission (via Healthcare Dive)',
+    sourceUrl: 'https://www.healthcaredive.com/news/medicare-advantage-overpayments-76b-2026-medpac/809859/',
+    lastVerified: '2026-12-07',
+    category: 'medicare',
+    notes: 'MedPAC estimates Medicare will spend ~14% (about $76B) more on Medicare Advantage enrollees in 2026 than if they were in traditional Medicare; insurers dispute the methodology. It is back in the news as CMS proposes new Medicare Advantage audits and payment cuts'
   },
   trending7: {
-    label: 'Protecting American Taxpayers Act (Claimed Savings)',
-    value: 240_000_000_000,          // $240 billion (sponsor's projected savings)
-    source: 'Sen. Joni Ernst (S. 4378) / Citizens Against Government Waste',
-    sourceUrl: 'https://www.cagw.org/this-week-in-waste-july-17-2026/',
-    lastVerified: '2026-08-03',
-    category: 'general',
-    notes: 'Introduced July 2026, bundling 15 separate bills that the sponsor projects would save $240B; the estimate comes from the sponsor rather than CBO and has not been independently scored',
+    label: 'CMS "CRUSH" Fraud Rule (Claimed Savings)',
+    value: 90_000_000_000,           // ~$90 billion (CMS's 10-year savings estimate)
+    source: 'Centers for Medicare & Medicaid Services proposed rule (via Crowell & Moring)',
+    sourceUrl: 'https://www.crowell.com/en/insights/client-alerts/cms-seeks-to-crush-fraud-waste-and-abuse-in-federal-health-programs',
+    lastVerified: '2026-12-07',
+    category: 'medicare',
+    notes: 'The CRUSH proposed rule (published Nov. 19, 2026) revives Medicare Advantage RADV audit clawbacks that a court struck down, plus new fraud-reporting rules; CMS says it would save nearly $90B over 10 years. This is a proposed rule with comments due Jan. 19, 2027, and insurers are expected to fight it',
     isSavings: true
   }
 };
