@@ -155,68 +155,67 @@ const PERMANENT_SPENDING = {
 // The workflow searches for spending scandals, controversies, and hot topics
 const TRENDING_SPENDING = {
   trending1: {
-    label: 'Iran War Supplemental Request',
-    value: 87_600_000_000,           // $87.6 billion (White House emergency supplemental request)
-    source: 'CSIS / PBS NewsHour / Military Times',
-    sourceUrl: 'https://www.csis.org/analysis/war-costs-make-third-876-billion-supplemental-request',
-    lastVerified: '2026-08-03',
+    label: "Trump's $1.5 Trillion Defense Budget Request",
+    value: 1_500_000_000_000,        // $1.5 trillion (FY2027 national defense request)
+    source: 'White House FY2027 request (via Military.com / Quincy Institute / The Intercept)',
+    sourceUrl: 'https://www.military.com/hegseth-calls-1-5-trillion-military-budget-a-bare-minimum-as-iran-war-continues',
+    lastVerified: '2026-12-15',
     category: 'defense',
-    notes: 'White House asked Congress on June 24, 2026 for $87.6B, with $67.1B (77%) going to the Pentagon; DoD says the war has cost $37.5B so far but outside analysts put the real figure near $200B; the Pentagon warns it runs out of war funding within weeks'
+    notes: 'A 42% ($445B) jump over FY2026 - $1.15T in regular appropriations plus the rest via a reconciliation bill Congress has not passed; Hegseth calls it a "bare minimum" while critics in both parties call it unaffordable, and it helped drive the Dec. 11 shutdown standoff. Reports say a compromise nearer $1-1.1T is more likely'
   },
   trending2: {
-    label: 'Golden Dome Missile Shield',
-    value: 1_200_000_000_000,        // $1.2 trillion (CBO 20-year build + maintain estimate)
-    source: 'Congressional Budget Office (via NPR / Defense News)',
-    sourceUrl: 'https://www.npr.org/2026/05/13/g-s1-121780/trumps-golden-dome-cost',
-    lastVerified: '2026-08-03',
+    label: 'Iran War Cost So Far (Pentagon Figure)',
+    value: 48_300_000_000,           // $48.3 billion (Pentagon comptroller estimate)
+    source: 'Pentagon Comptroller / DoD Inspector General (via Army Times / Gray News)',
+    sourceUrl: 'https://www.armytimes.com/news/pentagon-congress/2026/12/09/iran-war-costs-have-surged-past-46-billion-watchdog-report-shows/',
+    lastVerified: '2026-12-15',
     category: 'defense',
-    notes: 'CBO says $1.2T over 20 years - roughly 6x the $185B the administration budgeted in FY2027; space-based interceptors alone are ~70% of acquisition cost; Pentagon disputes the estimate and still will not publish a price tag of its own'
+    notes: 'The Pentagon puts the war at ~$48B, mostly munitions, and a DoD IG report this month said nearly $47B was spent by the end of September; the figure excludes damage to U.S. bases, veterans health care and fuel costs, and independent estimates run $113B-$150B+. Democrats tried to bar stopgap funds from offensive action against Iran'
   },
   trending3: {
-    label: 'ICE Detention Expansion',
-    value: 45_000_000_000,           // $45 billion (detention expansion funding in the 2025 reconciliation law)
-    source: 'Brennan Center for Justice / Washington Post',
-    sourceUrl: 'https://www.brennancenter.org/our-work/research-reports/how-ices-budget-boom-changing-immigration-detention',
-    lastVerified: '2026-08-03',
+    label: 'Tariff Refunds Paid to Importers',
+    value: 130_900_000_000,          // $130.9 billion (refunds processed incl. interest as of Nov. 24)
+    source: 'U.S. Customs and Border Protection court filings (via Fortune / Yahoo Finance)',
+    sourceUrl: 'https://fortune.com/2026/12/04/tariff-refunds-companies-price-cuts-bonuses/',
+    lastVerified: '2026-12-15',
     category: 'general',
-    notes: '$45B for detention expansion - a ~400% increase that exceeds the entire federal prison system budget; ICE plans $38.3B on converting 24 warehouses into detention centers, and on July 27, 2026 extended a no-bid El Paso contract worth up to $776M more amid nationwide protests'
+    notes: 'After the Supreme Court struck down the IEEPA tariffs, the government has refunded ~$131B (with interest) to importers - Walmart alone got ~$3B and Apple $2.2B - while consumers who paid higher prices get nothing directly, sparking 100+ class-action suits. CBO says refunds helped cut customs revenue 38% this fiscal year. Technically a refund of revenue, not program spending'
   },
   trending4: {
-    label: 'Record 2026 Farm Bailout Payments',
-    value: 55_300_000_000,           // $55.3 billion (total 2026 federal farm program payments if the new request is approved)
-    source: 'Environmental Working Group / USDA',
-    sourceUrl: 'https://www.ewg.org/news-insights/news/2026/07/triple-dipping-taxpayer-dollars-trump-eyes-billions-more-subsidies',
-    lastVerified: '2026-08-03',
+    label: 'ICE Purchases of Private Prisons',
+    value: 3_600_000_000,            // $3.6 billion (detention facilities bought from private prison firms)
+    source: 'NPR / Government Accountability Office',
+    sourceUrl: 'https://www.npr.org/2026/12/11/nx-s1-6068135/ice-buys-immigration-detention-facilities-from-private-prisons-for-billions-of-dollars',
+    lastVerified: '2026-12-15',
     category: 'general',
-    notes: 'A new $11B tariff-relief request on top of $44B already promised would push 2026 farm payments to a record $55.3B; critics call it "triple dipping" - roughly 40% is projected to flow to the largest farms, and the money comes from USDA accounts, not tariff revenue'
+    notes: 'ICE has bought at least seven detention facilities in CA, KS, MN, WA and NJ for over $3.6B, part of the $45B detention budget from the 2025 law; a GAO report found ICE paid for nearly 10,000 empty beds a day and bought warehouses it now plans to sell, including one for $128.6M that sold for $29.4M in 2023'
   },
   trending5: {
-    label: 'Medicare Fraud Identified (HHS Claim)',
-    value: 42_000_000_000,           // $42 billion (fraud HHS says it has identified to date)
-    source: 'U.S. Department of Health and Human Services / CMS',
-    sourceUrl: 'https://www.hhs.gov/press-room/hhs-defers-medicaid-payments-california-minnesota-fraud-review.html',
-    lastVerified: '2026-08-03',
-    category: 'medicare',
-    notes: 'HHS said on July 21, 2026 it has identified $42B in Medicare fraud while deferring $1B+ in Medicaid payments to California and Minnesota; the figure is a claim, not an audited total - GAO separately pegged FY2025 improper payments at $57B for Medicare and $37B for Medicaid'
+    label: 'House-Passed Farm Bill',
+    value: 1_300_000_000_000,        // $1.3 trillion (approximate 10-year cost as reported)
+    source: 'Townhall / Yahoo News (House vote Dec. 11, 2026)',
+    sourceUrl: 'https://townhall.com/columnists/jeffcrouere/2026/12/14/gop-gave-away-the-farm-in-pork-barrel-bill-n2688006',
+    lastVerified: '2026-12-15',
+    category: 'general',
+    notes: 'Passed the House 376-43 on Dec. 11; critics call it a "pork barrel" bill over E15 ethanol provisions, a two-year delay of SNAP cuts, and crop subsidies, and Rep. Burchett urged a veto. The $1.3T figure comes from an opinion column, not a CBO score - most of a farm bill\'s 10-year cost is SNAP. Senate action is pending'
   },
   trending6: {
-    label: 'Interest on the Debt (9 Months of FY2026)',
-    value: 857_000_000_000,          // $857 billion (net interest, first 9 months of FY2026)
-    source: 'Congressional Budget Office (via Taxpayers for Common Sense)',
-    sourceUrl: 'https://www.taxpayer.net/budget-appropriations-tax/nine-months-1-4-trillion-the-congressional-budget-office-releases-monthly-budget-review/',
-    lastVerified: '2026-08-03',
-    category: 'interest',
-    notes: 'CBO: $857B in net interest through nine months of FY2026 - over $3B a day, against a $1.4T deficit; the deficit is only holding steady because tariff revenue is up, not because spending slowed'
+    label: 'Trump-Class Battleship Fleet',
+    value: 275_000_000_000,          // $275 billion (CBO estimate for 15 ships, excluding R&D)
+    source: 'Congressional Budget Office (via 19FortyFive / Baird Maritime)',
+    sourceUrl: 'https://www.19fortyfive.com/2026/12/the-us-navy-says-its-15-new-battleships-would-cost-10400000000-each-but-the-cbo-says-18300000000/',
+    lastVerified: '2026-12-15',
+    category: 'defense',
+    notes: 'CBO estimates ~$18.3B per ship ($23.4B for the lead ship) versus the Navy\'s $10.4B, because the Navy left out nuclear propulsion; CBO calls its estimate "highly uncertain" and some outside lifecycle projections reach $500-700B. Democrats have targeted the program in the defense budget fight'
   },
   trending7: {
-    label: 'Protecting American Taxpayers Act (Claimed Savings)',
-    value: 240_000_000_000,          // $240 billion (sponsor's projected savings)
-    source: 'Sen. Joni Ernst (S. 4378) / Citizens Against Government Waste',
-    sourceUrl: 'https://www.cagw.org/this-week-in-waste-july-17-2026/',
-    lastVerified: '2026-08-03',
-    category: 'general',
-    notes: 'Introduced July 2026, bundling 15 separate bills that the sponsor projects would save $240B; the estimate comes from the sponsor rather than CBO and has not been independently scored',
-    isSavings: true
+    label: 'Interest on the Debt (First 2 Months of FY2027)',
+    value: 216_000_000_000,          // $216 billion (net interest, Oct-Nov 2026)
+    source: 'Congressional Budget Office Monthly Budget Review',
+    sourceUrl: 'https://www.cbo.gov/system/files/2026-12/61987-MBR.pdf',
+    lastVerified: '2026-12-15',
+    category: 'interest',
+    notes: 'CBO (Dec. 8): net interest rose 17% to $216B in just October and November - over $3.5B a day - as the two-month deficit hit $588B; customs duties fell 38% as tariff refunds were paid out'
   }
 };
 
