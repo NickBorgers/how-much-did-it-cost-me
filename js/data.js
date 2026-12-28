@@ -155,68 +155,68 @@ const PERMANENT_SPENDING = {
 // The workflow searches for spending scandals, controversies, and hot topics
 const TRENDING_SPENDING = {
   trending1: {
-    label: 'Iran War Supplemental Request',
-    value: 87_600_000_000,           // $87.6 billion (White House emergency supplemental request)
-    source: 'CSIS / PBS NewsHour / Military Times',
-    sourceUrl: 'https://www.csis.org/analysis/war-costs-make-third-876-billion-supplemental-request',
-    lastVerified: '2026-08-03',
+    label: 'Iran War Cost (Pentagon Estimate)',
+    value: 48_300_000_000,           // $48.3 billion (Pentagon estimate as of Nov. 13, 2026)
+    source: 'Pentagon / Associated Press',
+    sourceUrl: 'https://www.1011now.com/2026/11/20/pentagon-puts-iran-war-cost-483-billion-excluding-base-damage/',
+    lastVerified: '2026-12-28',
     category: 'defense',
-    notes: 'White House asked Congress on June 24, 2026 for $87.6B, with $67.1B (77%) going to the Pentagon; DoD says the war has cost $37.5B so far but outside analysts put the real figure near $200B; the Pentagon warns it runs out of war funding within weeks'
+    notes: 'Pentagon puts the war at $48.3B as of Nov. 13 (comptroller said ~$48B on Dec. 5), excluding billions in damage to U.S. bases; Congress never appropriated money specifically for it, and the war funding fight nearly shut the government down on Dec. 11. Harvard\'s Linda Bilmes says the true long-term cost will top $1 trillion'
   },
   trending2: {
-    label: 'Golden Dome Missile Shield',
-    value: 1_200_000_000_000,        // $1.2 trillion (CBO 20-year build + maintain estimate)
-    source: 'Congressional Budget Office (via NPR / Defense News)',
-    sourceUrl: 'https://www.npr.org/2026/05/13/g-s1-121780/trumps-golden-dome-cost',
-    lastVerified: '2026-08-03',
+    label: '$1.5 Trillion FY2027 Defense Budget Request',
+    value: 1_500_000_000_000,        // $1.5 trillion (requested FY2027 defense topline)
+    source: 'Defense One / Pentagon',
+    sourceUrl: 'https://www.defenseone.com/business/2026/12/political-showdown-brews-over-swelling-trillion-dollar-defense-budget/417696/',
+    lastVerified: '2026-12-28',
     category: 'defense',
-    notes: 'CBO says $1.2T over 20 years - roughly 6x the $185B the administration budgeted in FY2027; space-based interceptors alone are ~70% of acquisition cost; Pentagon disputes the estimate and still will not publish a price tag of its own'
+    notes: 'Hegseth called $1.5T a "bare minimum" and 20 top generals and admirals urged Congress to pass it - roughly a $500B jump over current levels; $350B would have to come through a reconciliation bill Republicans lack the votes for, and Democrats taking Congress in January say they could accept about $1.15T'
   },
   trending3: {
-    label: 'ICE Detention Expansion',
-    value: 45_000_000_000,           // $45 billion (detention expansion funding in the 2025 reconciliation law)
-    source: 'Brennan Center for Justice / Washington Post',
-    sourceUrl: 'https://www.brennancenter.org/our-work/research-reports/how-ices-budget-boom-changing-immigration-detention',
-    lastVerified: '2026-08-03',
+    label: 'Rand Paul Festivus Report "Waste"',
+    value: 2_054_000_000_000,        // $2.054 trillion (total spending flagged as wasteful)
+    source: 'Sen. Rand Paul 2026 Festivus Report (via Political.org)',
+    sourceUrl: 'https://political.org/2026/12/23/rand-pauls-12th-annual-festivus-report-tallies-more-than-2-trillion-in-federal-spending-he-calls-wasteful/',
+    lastVerified: '2026-12-28',
     category: 'general',
-    notes: '$45B for detention expansion - a ~400% increase that exceeds the entire federal prison system budget; ICE plans $38.3B on converting 24 warehouses into detention centers, and on July 27, 2026 extended a no-bid El Paso contract worth up to $776M more amid nationwide protests'
+    notes: 'Released Dec. 23, the 12th annual report flags $2.054T, up $415B from last year; over half is $1.1T in debt interest, plus $233B in estimated fraud and $186B in improper payments. Viral examples include $237,595 to study "wine moms." The total is Paul\'s opinion of what is wasteful, not an audit finding'
   },
   trending4: {
-    label: 'Record 2026 Farm Bailout Payments',
-    value: 55_300_000_000,           // $55.3 billion (total 2026 federal farm program payments if the new request is approved)
-    source: 'Environmental Working Group / USDA',
-    sourceUrl: 'https://www.ewg.org/news-insights/news/2026/07/triple-dipping-taxpayer-dollars-trump-eyes-billions-more-subsidies',
-    lastVerified: '2026-08-03',
-    category: 'general',
-    notes: 'A new $11B tariff-relief request on top of $44B already promised would push 2026 farm payments to a record $55.3B; critics call it "triple dipping" - roughly 40% is projected to flow to the largest farms, and the money comes from USDA accounts, not tariff revenue'
+    label: 'Interest on the Debt (FY2026)',
+    value: 1_050_000_000_000,        // $1.05 trillion (net interest, fiscal year 2026)
+    source: 'U.S. Treasury / CBO (via Political.org)',
+    sourceUrl: 'https://political.org/2026/12/27/u-s-spent-1-05-trillion-on-debt-interest-in-fiscal-2026-more-than-the-965-billion-it-spent-on-defense/',
+    lastVerified: '2026-12-28',
+    category: 'interest',
+    notes: 'The U.S. spent ~$1.05T on net interest in FY2026 (CBO rounds to $1.1T) - more than the ~$965B spent on defense and about $3B a day; interest now eats 19.5% of federal revenue, and the deficit was about $2T'
   },
   trending5: {
-    label: 'Medicare Fraud Identified (HHS Claim)',
-    value: 42_000_000_000,           // $42 billion (fraud HHS says it has identified to date)
-    source: 'U.S. Department of Health and Human Services / CMS',
-    sourceUrl: 'https://www.hhs.gov/press-room/hhs-defers-medicaid-payments-california-minnesota-fraud-review.html',
-    lastVerified: '2026-08-03',
-    category: 'medicare',
-    notes: 'HHS said on July 21, 2026 it has identified $42B in Medicare fraud while deferring $1B+ in Medicaid payments to California and Minnesota; the figure is a claim, not an audited total - GAO separately pegged FY2025 improper payments at $57B for Medicare and $37B for Medicaid'
+    label: 'ICE $45B Detention Fund (GAO Audit)',
+    value: 45_000_000_000,           // $45 billion (detention funding in the 2025 reconciliation law)
+    source: 'Government Accountability Office (via AZFamily / Axios)',
+    sourceUrl: 'https://www.azfamily.com/2026/11/27/federal-audit-questions-how-ice-is-spending-45-billion-detention-funding/',
+    lastVerified: '2026-12-28',
+    category: 'general',
+    notes: 'GAO found ICE paid at least 50% above assessed value for warehouses ($1B+ for 11, seven now being sold at a likely loss) and ~$13M a month for empty beds; incoming Democratic majorities plan subpoenas starting in January'
   },
   trending6: {
-    label: 'Interest on the Debt (9 Months of FY2026)',
-    value: 857_000_000_000,          // $857 billion (net interest, first 9 months of FY2026)
-    source: 'Congressional Budget Office (via Taxpayers for Common Sense)',
-    sourceUrl: 'https://www.taxpayer.net/budget-appropriations-tax/nine-months-1-4-trillion-the-congressional-budget-office-releases-monthly-budget-review/',
-    lastVerified: '2026-08-03',
-    category: 'interest',
-    notes: 'CBO: $857B in net interest through nine months of FY2026 - over $3B a day, against a $1.4T deficit; the deficit is only holding steady because tariff revenue is up, not because spending slowed'
+    label: 'Lapsed ACA Subsidies (Federal Savings)',
+    value: 35_000_000_000,           // $35 billion (less spent on ACA subsidies in 2026)
+    source: 'NPR / Congressional Research Service',
+    sourceUrl: 'https://www.npr.org/2026/12/23/nx-s1-6088927/obamaca-aca-marketplace-2027-enrollment-healthcare-costs-uninsured',
+    lastVerified: '2026-12-28',
+    category: 'medicare',
+    notes: 'With enhanced ACA tax credits expired, Washington spent about $35B less on subsidies in 2026 while average enrollee premium costs jumped 58% - some families now face ~$30,000 a year; a House-passed extension stalled in the Senate and open enrollment ends Jan. 15',
+    isSavings: true
   },
   trending7: {
-    label: 'Protecting American Taxpayers Act (Claimed Savings)',
-    value: 240_000_000_000,          // $240 billion (sponsor's projected savings)
-    source: 'Sen. Joni Ernst (S. 4378) / Citizens Against Government Waste',
-    sourceUrl: 'https://www.cagw.org/this-week-in-waste-july-17-2026/',
-    lastVerified: '2026-08-03',
+    label: 'Procurement Irregularities (Fraud Task Force)',
+    value: 13_000_000_000,           // $13 billion (federal procurement irregularities flagged)
+    source: 'White House Task Force to Eliminate Fraud (via Political.org)',
+    sourceUrl: 'https://political.org/2026/12/28/wigs-dresses-and-phantom-enrollees-fraud-task-force-cites-2026s-biggest-schemes/',
+    lastVerified: '2026-12-28',
     category: 'general',
-    notes: 'Introduced July 2026, bundling 15 separate bills that the sponsor projects would save $240B; the estimate comes from the sponsor rather than CBO and has not been independently scored',
-    isSavings: true
+    notes: 'The Vance-led fraud task force\'s year-end roundup flagged $13B+ in federal contracting irregularities, alongside a $730M ACA phantom-enrollee scheme and a $906M wound-care billing case; these are administration tallies and allegations, not independently verified totals'
   }
 };
 
